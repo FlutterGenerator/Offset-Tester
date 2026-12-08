@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:id="@+id/linear1"
+    android:background="#00000000"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout
+        android:orientation="vertical"
+        android:id="@+id/activity_mainLinearLayout1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="10.0dip">
+        <TextView
+            android:textSize="23.0sp"
+            android:typeface="serif"
+            android:textStyle="bold"
+            android:textColor="#ff00ffff"
+            android:layout_gravity="center"
+            android:id="@+id/activity_mainTextView1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_margin="12.0dip"
+            android:text="Offset Tester V2.5" />
+    </LinearLayout>
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <LinearLayout
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+                <LinearLayout
+                    android:gravity="center"
+                    android:orientation="horizontal"
+                    android:id="@+id/activity_mainLinearLayout2"
+                    android:layout_width="50.0dip"
+                    android:layout_height="40.0dip">
+                    <ImageView
+                        android:id="@+id/YoutubeID"
+                        android:layout_width="30.0dip"
+                        android:layout_height="30.0dip"
+                        android:src="@drawable/youtube"
+                        android:onClick="Youtube"
+                        android:contentDescription="YouTube Icon" />
+                </LinearLayout>
+                <Space
+                    android:layout_width="70.0dip"
+                    android:layout_height="40.0dip" />
+                <LinearLayout
+                    android:gravity="center"
+                    android:orientation="horizontal"
+                    android:id="@+id/activity_mainLinearLayout3"
+                    android:layout_width="50.0dip"
+                    android:layout_height="40.0dip">
+                    <ImageView
+                        android:id="@+id/WebID"
+                        android:layout_width="30.0dip"
+                        android:layout_height="30.0dip"
+                        android:src="@drawable/web"
+                        android:onClick="Website"
+                        android:contentDescription="Website Icon" />
+                </LinearLayout>
+                <Space
+                    android:layout_width="70.0dip"
+                    android:layout_height="40.0dip" />
+                <LinearLayout
+                    android:gravity="center"
+                    android:orientation="horizontal"
+                    android:id="@+id/activity_mainLinearLayout4"
+                    android:layout_width="50.0dip"
+                    android:layout_height="40.0dip">
+                    <ImageView
+                        android:id="@+id/TelegramID"
+                        android:layout_width="30.0dip"
+                        android:layout_height="30.0dip"
+                        android:src="@drawable/telegram"
+                        android:onClick="Telegram"
+                        android:contentDescription="Telegram Icon" />
+                </LinearLayout>
+            </LinearLayout>
+            <include
+                android:id="@+id/layout1"
+                layout="@layout/main_layout" />
+            <include
+                android:id="@+id/layout2"
+                layout="@layout/main_layout" />
+            <include
+                android:id="@+id/layout3"
+                layout="@layout/main_layout" />
+            <include
+                android:id="@+id/layout4"
+                layout="@layout/main_layout" />
+            <TextView
+                android:typeface="serif"
+                android:textStyle="bold"
+                android:textColor="#ffffffff"
+                android:id="@+id/activity_mainTextView2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="10.0dip"
+                android:layout_marginRight="10.0dip"
+                android:text="© © This Tool is made By Billionz Gaming If You Want More Tools Like This Support by Subscribing to our Channel On YouTube and Telegram"
+                android:shadowColor="#ff000000"
+                android:shadowRadius="7.0" />
+            <Space
+                android:layout_width="20.0dip"
+                android:layout_height="40.0dip" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
